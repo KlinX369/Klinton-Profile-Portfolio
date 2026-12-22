@@ -1,14 +1,14 @@
 :root {
-    --bg: #07130f;
-    --surface: #0d1d16;
-    --surface2: #13271d;
-    --soft: #193425;
+    --bg: #080d1d;
+    --surface: #0d1428;
+    --surface2: #111a32;
+    --soft: #151f38;
     --text: #f4f7f2;
-    --muted: #a9b5ac;
-    --line: rgba(220, 237, 224, 0.13);
-    --accent: #d8f36a;
-    --accent-strong: #66d49a;
-    --accent-ink: #08140e;
+    --muted: #abb5c9;
+    --line: rgba(205, 216, 245, 0.12);
+    --accent: #d9a64a;
+    --accent-strong: #e1b866;
+    --accent-ink: #080d1d;
     --cream: #f4f1e8;
     --paper: #fbfaf5;
     --shadow: 0 24px 70px rgba(7, 20, 12, 0.22);
@@ -25,8 +25,9 @@ body {
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font-family: Manrope, "Segoe UI", Arial, sans-serif;
-    line-height: 1.72;
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 16px;
+    line-height: 1.7;
     overflow-x: hidden;
     transition: background 0.25s, color 0.25s;
 }
@@ -118,9 +119,9 @@ button, input, textarea { font: inherit; }
     align-items: center;
     gap: 10px;
     color: var(--text);
-    font-size: 16px;
-    font-weight: 800;
-    letter-spacing: -0.5px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: -0.2px;
 }
 
 .brand img {
@@ -138,7 +139,7 @@ button, input, textarea { font: inherit; }
 .beyond-inner h2,
 .project-body h3,
 .github-callout h3 {
-    font-family: "Space Grotesk", "Segoe UI", sans-serif;
+    font-family: "Times New Roman", Georgia, serif;
 }
 
 .nav-links {
@@ -149,7 +150,7 @@ button, input, textarea { font: inherit; }
 
 .nav-links a {
     color: var(--muted);
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 700;
     transition: color 0.2s;
 }
@@ -219,7 +220,7 @@ button, input, textarea { font: inherit; }
 
 .hero h1 {
     margin: 0;
-    font-size: clamp(54px, 7.5vw, 91px);
+    font-size: clamp(52px, 6.6vw, 78px);
     line-height: 1.02;
     letter-spacing: -6px;
     font-weight: 800;
@@ -245,8 +246,8 @@ button, input, textarea { font: inherit; }
 .hero-intro {
     max-width: 570px;
     color: var(--muted);
-    font-size: 14px;
-    line-height: 1.95;
+    font-size: 16px;
+    line-height: 1.8;
 }
 
 .hero-actions {
@@ -264,7 +265,7 @@ button, input, textarea { font: inherit; }
     padding: 13px 18px;
     border: 1px solid transparent;
     border-radius: 4px;
-    font: 700 11px Manrope, sans-serif;
+    font: 700 13px "Times New Roman", Georgia, serif;
     cursor: pointer;
     transition: transform 0.2s, background 0.2s, border-color 0.2s;
 }
@@ -622,7 +623,7 @@ button, input, textarea { font: inherit; }
 .project-meta { display: flex; justify-content: space-between; color: var(--muted); font: 9px "DM Mono", monospace; letter-spacing: 0.8px; }
 .project-meta span:last-child { color: var(--accent); }
 .project-body h3 { margin: 13px 0 8px; font-size: 23px; letter-spacing: -0.8px; }
-.project-body p { min-height: 88px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.82; }
+.project-body p { min-height: 88px; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 7px; margin: 17px 0; }
 .tag-list span { padding: 5px 8px; border: 1px solid var(--line); border-radius: 3px; color: var(--muted); font: 9px "DM Mono", monospace; }
 .project-links { display: flex; align-items: center; gap: 8px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
@@ -655,7 +656,7 @@ button, input, textarea { font: inherit; }
     border-radius: 16px;
     background: var(--soft);
 }
-.github-callout h3 { margin: 0; font-family: "Space Grotesk", "Segoe UI", sans-serif; font-size: 24px; }
+.github-callout h3 { margin: 0; font-family: "Times New Roman", Georgia, serif; font-size: 26px; }
 
 .skills-layout {
     display: grid;
@@ -690,7 +691,7 @@ button, input, textarea { font: inherit; }
 .timeline-top { display: flex; align-items: baseline; flex-wrap: wrap; gap: 15px; }
 .timeline-top h3 { margin: 0; font-size: 16px; }
 .timeline-top span { color: var(--accent); font-size: 11px; }
-.timeline-content p { max-width: 730px; margin: 10px 0; color: var(--muted); font-size: 12px; line-height: 1.9; }
+.timeline-content p { max-width: 730px; margin: 10px 0; color: var(--muted); font-size: 15px; line-height: 1.72; }
 .timeline-content .tag-list { margin-bottom: 0; }
 
 .education-grid {
@@ -709,7 +710,7 @@ button, input, textarea { font: inherit; }
 .edu-year { position: absolute; top: 23px; right: 24px; color: var(--muted); font: 10px "DM Mono", monospace; }
 .education-card h3 { max-width: 330px; margin: 22px 0 4px; font-size: 17px; line-height: 1.4; }
 .edu-place { margin: 0; color: var(--accent); font-size: 11px; }
-.education-card p:last-child { margin: 12px 0 0; color: var(--muted); font-size: 11px; line-height: 1.8; }
+.education-card p:last-child { margin: 12px 0 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
 .education-highlight { background: var(--soft); }
 .education-highlight h3 { margin-top: 28px; }
 .edu-icon { position: absolute; top: 54px; right: 25px; color: var(--accent); font-size: 25px; }
@@ -753,7 +754,7 @@ button, input, textarea { font: inherit; }
     background: var(--bg);
 }
 .testimonial-icon { margin-bottom: 16px; color: var(--accent); font-size: 22px; }
-.testimonial-card > p { color: var(--muted); font-family: "Space Grotesk", "Segoe UI", sans-serif; font-size: 16px; line-height: 1.75; }
+.testimonial-card > p { color: var(--muted); font-family: "Times New Roman", Georgia, serif; font-size: 17px; line-height: 1.75; }
 .testimonial-author { display: flex; align-items: center; gap: 12px; margin-top: auto; padding-top: 24px; }
 .testimonial-author img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
 .testimonial-author div { display: grid; }
@@ -798,7 +799,7 @@ button, input, textarea { font: inherit; }
     outline: none;
     background: var(--bg);
     color: var(--text);
-    font: 12px Manrope, sans-serif;
+    font: 14px "Times New Roman", Georgia, serif;
     resize: vertical;
 }
 .contact-form input:focus,
@@ -849,7 +850,7 @@ button, input, textarea { font: inherit; }
 
 .contact-whatsapp strong {
     margin-top: 3px;
-    font-family: "Space Grotesk", sans-serif;
+    font-family: "Times New Roman", Georgia, serif;
     font-size: 15px;
 }
 
@@ -886,6 +887,38 @@ button, input, textarea { font: inherit; }
 .footer-inner > span,
 .back-top { margin: 0; color: var(--muted); font: 9px "DM Mono", monospace; }
 .back-top:hover { color: var(--accent); }
+
+/* Keep the complete portfolio in the requested editorial typeface. */
+.eyebrow,
+.hero-kicker,
+.hero-role,
+.social-row,
+.stack-label,
+.stack-caption,
+.hero-index,
+.hero-bottom,
+.fact-number,
+.language-top,
+.streak-note,
+.project-meta,
+.art-top,
+.tag-list span,
+.project-type,
+.skill-group-head span,
+.timeline-date,
+.edu-type,
+.edu-year,
+.contact-links a,
+.contact-form label,
+.contact-form input,
+.contact-form textarea,
+.contact-whatsapp small,
+.footer-inner p,
+.footer-inner > span,
+.back-top,
+.development-status {
+    font-family: "Times New Roman", Georgia, serif;
+}
 
 .footer-socials {
     display: flex;
@@ -970,7 +1003,7 @@ button, input, textarea { font: inherit; }
         gap: 7px;
         padding: 92px 28px 36px;
         border: 0;
-        background: rgba(7, 19, 15, 0.88);
+        background: rgba(8, 13, 29, 0.92);
         backdrop-filter: blur(24px);
         opacity: 0;
         visibility: hidden;
@@ -995,7 +1028,7 @@ button, input, textarea { font: inherit; }
         padding: 8px 0;
         border-bottom: 1px solid rgba(255,255,255,0.08);
         color: var(--text);
-        font-family: "Space Grotesk", sans-serif;
+        font-family: "Times New Roman", Georgia, serif;
         font-size: clamp(24px, 8vw, 42px);
         line-height: 1.2;
     }
@@ -1018,9 +1051,9 @@ button, input, textarea { font: inherit; }
         align-self: auto;
     }
     .hero { display: flex; min-height: auto; flex-direction: column; align-items: stretch; padding-top: 75px; padding-bottom: 75px; }
-    .hero h1 { font-size: clamp(53px, 15vw, 76px); letter-spacing: -4px; }
+    .hero h1 { font-size: clamp(46px, 13vw, 64px); letter-spacing: -2.5px; }
     .hero-role { font-size: 12px; }
-    .hero-intro { font-size: 12px; }
+    .hero-intro { font-size: 15px; line-height: 1.65; }
     .hero-visual { height: 390px; margin-top: 20px; transform: none; }
     .portrait-frame { width: 245px; height: 300px; }
     .orbit { width: 330px; height: 330px; }
@@ -1053,10 +1086,52 @@ button, input, textarea { font: inherit; }
     .development-project .project-art { height: 220px; }
     .project-body p { min-height: 0; }
     .github-callout { align-items: flex-start; flex-direction: column; }
-    .timeline-item { grid-template-columns: 1fr 14px; gap: 12px; }
-    .timeline-date { grid-column: 1 / -1; }
-    .timeline-marker { grid-column: 2; grid-row: 2; }
-    .timeline-content { grid-column: 1; grid-row: 2; }
+    .timeline {
+        position: relative;
+        border: 0;
+    }
+    .timeline::before {
+        content: "";
+        position: absolute;
+        top: 8px;
+        bottom: 28px;
+        left: 7px;
+        width: 1px;
+        background: var(--line);
+    }
+    .timeline-item {
+        position: relative;
+        display: block;
+        margin-bottom: 20px;
+        padding: 0 0 24px 30px;
+        border: 0;
+    }
+    .timeline-marker {
+        position: absolute;
+        z-index: 2;
+        top: 5px;
+        left: 2px;
+        width: 11px;
+        height: 11px;
+        margin: 0;
+        box-shadow: 0 0 0 5px var(--bg);
+    }
+    .timeline-date {
+        display: inline-block;
+        margin-bottom: 8px;
+        padding: 4px 8px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--accent);
+        font-size: 10px;
+    }
+    .timeline-content {
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--surface);
+    }
+    .timeline-content p { font-size: 14px; }
     .timeline-top { display: block; }
     .timeline-top span { display: block; margin-top: 4px; }
     .achievement-strip { gap: 10px; }
